@@ -3,42 +3,65 @@
 🎓 Mathematics & Economics graduate currently pursuing an **MSc in Big Data & Artificial Intelligence**.
 
 💼 Junior Solutions Engineer  
-📊 Interested in **Data Analytics, Big Data, Data Engineering & Artificial Intelligence**
+📊 Interested in **Data Science, Data Analytics, Big Data, Data Engineering & Artificial Intelligence**
 
 ## 🚀 About Me
 
 - 🎓 Background in Mathematics & Economics
 - 📚 Currently pursuing an MSc in Big Data & Artificial Intelligence
 - 💼 Working as a Junior Solutions Engineer
-- 💻 Building hands-on projects across Data, Big Data and AI technologies
-- ⚡ Currently working with distributed processing technologies such as Hadoop and Apache Spark
-- 🚀 Using this GitHub portfolio to document my technical development throughout the MSc
+- 💻 Developing hands-on projects across Data Science, Big Data and AI
+- ⚡ Exploring distributed computing and data processing with Hadoop and Apache Spark
+- 📈 Applying mathematical and statistical concepts to data analysis using Python and R
+- 🚀 Building this portfolio to document my technical development throughout my Master's degree
 
 ## 🛠️ Technologies & Tools
 
-### Programming & Data
-`Python` · `R` · `Pandas` · `Tidyverse` · `Matplotlib` · `ggplot2`
+### 🐍 Programming & Data Analysis
 
-### Big Data & Data Engineering
-`Apache Hadoop` · `HDFS` · `MapReduce` · `YARN` · `Apache Spark` · `PySpark` · `Spark SQL` · `Parquet`
+`Python` · `R` · `Pandas` · `NumPy` · `SciPy` · `Tidyverse` · `Matplotlib` · `ggplot2`
 
-### Systems
-`Linux` · `Bash` · `Shell Scripting`
+### 📊 Statistics & Data Science
 
-### Tools & Platforms
-`HUE` · `Cloudera Manager` · `Jupyter Notebook` · `Power BI` · `GitHub`
+`Descriptive Statistics` · `Probability Distributions` · `Statistical Inference` · `Data Visualization` · `Statistical Simulation`
+
+### ⚡ Big Data & Data Engineering
+
+`Apache Hadoop` · `HDFS` · `MapReduce` · `YARN` · `Apache Spark` · `PySpark` · `Spark SQL` · `RDDs` · `Parquet`
+
+### 🐧 Systems & Scripting
+
+`Linux` · `Bash` · `Shell Scripting` · `Process Management`
+
+### 🧰 Tools & Platforms
+
+`Jupyter Notebook` · `HUE` · `Cloudera Manager` · `Power BI` · `GitHub`
 
 ## 📂 Featured Projects
+
+### 📊 [Statistical Analysis & Inference with Python](https://github.com/carmenamenedo/python-statistical-inference)
+
+Statistical analysis and inference project developed with **Python, NumPy, SciPy and Matplotlib**.
+
+- Descriptive statistics and exploratory data analysis
+- Probability distributions
+- Iris dataset analysis
+- Statistical simulations
+- Sampling distributions
+- Likelihood functions and parameter estimation
+- Data visualization
+
+---
 
 ### ⚡ [PySpark Data Processing](https://github.com/carmenamenedo/pyspark-data-processing)
 
 Distributed data processing and performance analysis using **Apache Spark and PySpark**.
 
 - RDD transformations and actions
-- Statistical analysis with distributed datasets
+- Distributed statistical calculations
 - Spark SQL and DataFrames
 - Processing sensor data
-- Aggregations, joins and unions
+- Data aggregation, joins and unions
 - CSV vs Parquet performance comparison
 
 **Performance result:** CSV `~33.09 s` → Parquet `~10.22 s`
@@ -51,9 +74,9 @@ Distributed processing and benchmarking on a Hadoop cluster using **HDFS, MapRed
 
 - Worked with a distributed Hadoop cluster
 - Generated and sorted ~4 GB datasets
-- Analyzed Map and Reduce task execution
-- Benchmarked different levels of parallelism
-- Evaluated HDFS write performance
+- Analyzed Map and Reduce tasks
+- Evaluated different levels of parallelism
+- Benchmarked HDFS write performance
 - Monitored jobs using HUE and Cloudera Manager
 
 **TeraSort:** `67.00 s → 37.97 s` when increasing reducers from 1 to 8.
@@ -62,11 +85,11 @@ Distributed processing and benchmarking on a Hadoop cluster using **HDFS, MapRed
 
 ### 🐧 [Linux & Bash System Fundamentals](https://github.com/carmenamenedo/linux-bash-system-fundamentals)
 
-Linux and Bash project focused on **shell scripting, processes, system resources and performance analysis**.
+Linux and Bash project focused on **shell scripting, process management and performance analysis**.
 
 - Linux command-line tools
 - Bash scripting
-- Process and resource management
+- System resource monitoring
 - CPU affinity and memory limits
 - Task scheduling with `cron`
 - Sequential vs parallel execution
@@ -81,7 +104,7 @@ Exploratory data analysis and data wrangling project developed with **R and Tidy
 
 - Data cleaning and transformation
 - Wide-to-long data reshaping
-- Date processing
+- Date processing with `lubridate`
 - Missing value analysis
 - Grouped data analysis
 - Data visualization
@@ -100,18 +123,20 @@ Statistical analysis tool for CSV datasets developed with **Python, Pandas and M
 
 ## 🌱 Currently Learning
 
-Continuing to expand my skills through hands-on projects in:
+Continuing to expand my technical skills through practical projects in:
 
-`Data Engineering` · `Big Data` · `Machine Learning` · `Artificial Intelligence`
+`Data Science` · `Data Engineering` · `Machine Learning` · `Big Data` · `Artificial Intelligence`
 
-New technologies and projects will be added as I progress through the MSc.
+New projects and technologies will be added as I progress through the MSc.
 
 ## 🎯 Portfolio Goal
 
-My goal is to build a practical portfolio that shows my progression across the Data & AI ecosystem — from programming and data analysis to operating systems, distributed computing, data engineering and artificial intelligence.
+My goal is to build a practical portfolio that reflects my progression across the Data & AI ecosystem, combining my background in Mathematics and Economics with programming, statistical analysis, distributed computing and data engineering.
+
+Through these projects, I aim to strengthen my technical skills and document how I apply theoretical knowledge to practical problems.
 
 ---
 
 ### 📫 Let's Connect
 
-Feel free to explore my repositories and follow my progress in **Data, Big Data & AI**.
+Feel free to explore my repositories and follow my progress in **Data Science, Big Data & Artificial Intelligence**.
